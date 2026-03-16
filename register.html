@@ -1,0 +1,476 @@
+﻿<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+  <title>Register - RedPay</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-mobile-web-app-title" content="RedPay">
+  <meta name="application-name" content="RedPay">
+  <meta name="description" content="RedPay is a sleek and secure payment platform designed with the latest technology for speed and functionality.">
+  <link rel="shortcut icon" href="public/asset/images/favicon.png">
+  <link rel="stylesheet" href="public/asset/css/toast.css" type="text/css">
+  <link rel="stylesheet" href="public/asset/dashboard/vendor/nucleo/css/nucleo.css" type="text/css">
+  <link rel="stylesheet" href="public/asset/dashboard/vendor/%40fortawesome/fontawesome-free/css/all.min.css" type="text/css">
+  <link rel="stylesheet" href="public/asset/dashboard/vendor/datatables.net-bs4/css/dataTables.bootstrap4.min.css">
+  <link rel="stylesheet" href="public/asset/dashboard/vendor/datatables.net-buttons-bs4/css/buttons.bootstrap4.min.css">
+  <link rel="stylesheet" href="public/asset/dashboard/vendor/datatables.net-select-bs4/css/select.bootstrap4.min.css">
+  <link rel="stylesheet" href="public/asset/dashboard/css/argon.css?v=1.1.0" type="text/css">
+  <link rel="stylesheet" href="public/asset/css/sweetalert.css" type="text/css">
+  <link href="public/asset/fonts/fontawesome/css/all.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="public/asset/dashboard/css/pincode.css?v=1.1.0" type="text/css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cern:wght@300;400;500;700&display=swap');
+</style>
+<style>
+
+
+
+.iti {
+    position: relative;
+    display: block;
+}
+
+@font-face{
+    font-family:'HKGroteskPro';
+    font-weight:400;
+    src:url(public/asset/fonts/HKGroteskPro/HKGroteskPro-Regular.woff2) format("woff2"),
+    url(public/asset/fonts/HKGroteskPro/HKGroteskPro-Regular.woff) format("woff")
+  }
+  @font-face{
+    font-family:'HKGroteskPro';
+    font-weight:500;
+    src:url(public/asset/fonts/HKGroteskPro/HKGroteskPro-Medium.woff2) format("woff2"),
+    url(public/asset/fonts/HKGroteskPro/HKGroteskPro-Medium.woff) format("woff")
+  }
+  @font-face{
+    font-family:'HKGroteskPro';
+    font-weight:700;
+    src:url(public/asset/fonts/HKGroteskPro/HKGroteskPro-Bold.woff2) format("woff2"),
+    url(public/asset/fonts/HKGroteskPro/HKGroteskPro-Bold.woff) format("woff")
+  }  
+  @font-face{
+    font-family:'HKGroteskPro';
+    font-weight:600;
+    src:url(public/asset/fonts/HKGroteskPro/HKGroteskPro-SemiBold.woff2) format("woff2"),
+    url(public/asset/fonts/HKGroteskPro/HKGroteskPro-SemiBold.woff) format("woff")
+  }
+
+body
+{
+    font-family: "Cern", sans-serif;
+}
+pre,code,kbd,samp
+{
+    font-family: "Cern", Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+.tooltip
+{
+    font-family: "Cern", sans-serif;
+}
+.popover
+{
+    font-family: "Cern", sans-serif;
+}
+.text-monospace
+{
+    font-family: "Cern", Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace !important;
+}
+.btn-group-colors > .btn:before
+{
+    font-family: "Cern", sans-serif;
+}
+.has-danger:after
+{
+    font-family: 'Cern';
+}
+.fc-icon
+{
+    font-family: "Cern", sans-serif;
+}
+.ql-container
+{
+    font-family: "Cern", sans-serif;
+}
+</style></head>
+
+<body class="bg-primary dd-bg">
+  <nav id="navbar-main" class="navbar navbar-horizontal navbar-transparent navbar-main navbar-expand-lg navbar-dark">
+    <div class="container">
+            <a class="navbar-brand text-dark" href="index.htm">
+        <span class="text-md text-white"><i class="fal fa-house"></i></span>
+      </a>
+            <div class="navbar-collapse navbar-custom-collapse collapse" id="navbar-collapse">
+        <div class="navbar-collapse-header">
+          <div class="row">
+            <div class="col-6 collapse-brand">
+                            <a href="index.htm">
+                <span class="text-md text-white"><i class="fal fa-house"></i> Sign out</span>
+              </a>
+                          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="main-content">
+  <div class="container pt-7">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+                <div class="card">
+          <div class="card-body">
+            <div class="media align-items-center">
+              <div class="media-body">
+                <p class="text-dark">We are currently under maintenance, please try again later</p>
+              </div>
+            </div>
+          </div>
+        </div>
+                <div class="card mb-0">
+          <div class="card-body px-lg-5 py-lg-5">
+            <div class="text-center text-dark mb-5">
+              <div class="row justify-content-center">
+                <div class="col-md-8 px-5 pt-4">
+                  <div class="card-profile-image">
+                    <img src="public/asset/images/dark_logo.png" class="logo">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <form role="form" action="https://getredpay.com/register/submit?type=business" id="payment-form" method="post">
+              <input type="hidden" name="_token" value="tkqGPivUn3jOc2vvvemWeIGJS6tfWcsZQMiYEwcI">              <div class="form-group mb-3">
+                <select class="form-control" name="account_type" id="account_type">
+                  <option value="">Select Account Type</option>
+                  <option value="individual">Individual account</option>
+                  <option value="business">Business account</option>
+                </select>
+                              </div>
+              <div id="displayBusiness" style="display:none;">
+                <div class="form-group mb-3">
+                  <input class="form-control slug_input" placeholder="Business name" value="" type="text" name="business_name" id="business_name">
+                                  </div>
+                <div class="loader text-center" style="display: none;"><span class="spinner-border spinner-border-sm mb-2"></span></div>
+                <p class="text-danger fs-14 mt-0 mb-2" id="name_exist" style="display: none;"><i class="fal fa-ban"></i> This name is already taken, try another one.</p>
+                <p class="text-success fs-14 mt-0 mb-2" id="name_available" style="display: none;"><i class="fal fa-check-circle"></i> Name is available.</p>
+                <div class="form-group row">
+    <div class="col-lg-12">
+        <select class="form-control select" name="mcc" id="mcc">
+            <option value="">What good or services do you provide</option>
+            <option value="7623">A/C, Refrigeration Repair</option>
+            <option value="8931">Accounting/Bookkeeping Services</option>
+            <option value="7311">Advertising Services</option>
+            <option value="5939">Agriculture and Agribusiness</option>
+            <option value="5932">Antique Shops</option>
+            <option value="8911">Architectural/Surveying Services</option>
+            <option value="5970">Artists Supply and Craft Shops</option>
+            <option value="7531">Auto Body Repair Shops</option>
+            <option value="7535">Auto Paint Shops</option>
+            <option value="7538">Auto Service Shops</option>
+            <option value="5531">Auto and Home Supply Stores</option>
+            <option value="5533">Automotive Parts and Accessories Stores</option>
+            <option value="5532">Automotive Tire Stores</option>
+            <option value="5462">Bakeries</option>
+            <option value="7230">Barber and Beauty Shops</option>
+            <option value="5937">Banks and Fintechs</option>
+            <option value="5938">Banking Agency and Hubs</option>
+            <option value="5940">Bicycle Shops</option>
+            <option value="7932">Billiard/Pool Establishments</option>
+            <option value="5942">Book Stores</option>
+            <option value="5192">Books, Periodicals, and Newspapers</option>
+            <option value="8244">Business/Secretarial Schools</option>
+            <option value="7278">Buying/Shopping Services</option>
+            <option value="5946">Camera and Photographic Supply Stores</option>
+            <option value="5441">Candy, Nut, and Confectionery Stores</option>
+            <option value="7512">Car Rental Agencies</option>
+            <option value="7542">Car Washes</option>
+            <option value="1750">Carpentry Services</option>
+            <option value="7217">Carpet/Upholstery Cleaning</option>
+            <option value="5811">Caterers</option>
+            <option value="7349">Cleaning and Maintenance</option>
+            <option value="7296">Clothing Rental</option>
+            <option value="8220">Colleges, Universities</option>
+            <option value="5139">Commercial Footwear</option>
+            <option value="7333">Commercial Photography, Art and Graphics</option>
+            <option value="4816">Computer Network Services</option>
+            <option value="7372">Computer Programming</option>
+            <option value="7379">Computer Repair</option>
+            <option value="5734">Computer Software Stores</option>
+            <option value="5045">Computers, Peripherals, and Software</option>
+            <option value="1771">Concrete Work Services</option>
+            <option value="7392">Consulting, Public Relations</option>
+            <option value="5311">Department Stores</option>
+            <option value="5714">Drapery, Window Covering, and Upholstery Stores</option>
+            <option value="7216">Dry Cleaners</option>
+            <option value="5812">Eating Places, Restaurants</option>
+            <option value="8299">Educational Services</option>
+            <option value="5065">Electrical Parts and Equipment</option>
+            <option value="1731">Electrical Services</option>
+            <option value="7622">Electronics Repair Shops</option>
+            <option value="5732">Electronics Stores</option>
+            <option value="7394">Equipment Rental</option>
+            <option value="5651">Family Clothing Stores</option>
+            <option value="5814">Fast Food Restaurants</option>
+            <option value="5981">Fish and Meat Business</option>
+            <option value="5713">Floor Covering Stores</option>
+            <option value="5992">Florists</option>
+            <option value="5193">Florists Supplies, Nursery Stock, and Flowers</option>
+            <option value="7641">Furniture Repair, Refinishing</option>
+            <option value="5712">Furniture, Home Furnishings, and Equipment Stores, Except Appliances</option>
+            <option value="1520">General Services</option>
+            <option value="5231">Glass, Paint, and Wallpaper Stores</option>
+            <option value="5411">Grocery Stores, Supermarkets</option>
+            <option value="5251">Hardware Stores</option>
+            <option value="5072">Hardware, Equipment, and Supplies</option>
+            <option value="7298">Health and Beauty Spas</option>
+            <option value="1711">Heating, Plumbing, A/C</option>
+            <option value="5945">Hobby, Toy, and Game Shops</option>
+            <option value="5200">Home Supply Warehouse Stores</option>
+            <option value="7011">Hotels, Motels, and Resorts</option>
+            <option value="5722">Household Appliance Stores/option>
+            <option value="9950">Intra-Company Purchases</option>
+            <option value="5944">Jewelry Stores, Watches, Clocks, and Silverware Stores</option>
+            <option value="0780">Landscaping Services</option>
+            <option value="7211">Laundries</option>
+            <option value="7210">Laundry, Cleaning Services</option>
+            <option value="5948">Luggage and Leather Goods Stores</option>
+            <option value="5211">Lumber, Building Materials Stores</option>
+            <option value="1740">Masonry, Stonework, and Plaster</option>
+            <option value="5935">Wrecking and Salvage Yards</option>
+            <option value="5935">Web and Internet Business</option>
+            <option value="5940">Others</option>
+        </select>
+            </div>
+</div>              </div>
+              <div class="form-group row">
+                <div class="col-lg-12">
+                  <select class="form-control select" name="country" id="country" required="">
+                    <option value="">Select country</option>
+                                                            <option value="1*XOF*+229*BJ">
+                      🇧🇯 Benin
+                    </option>
+                                        <option value="2*XOF*+226*BF">
+                      🇧🇫 Burkina Faso
+                    </option>
+                                        <option value="13*XAF*+237*CM">
+                      🇨🇲 Cameroon
+                    </option>
+                                        <option value="27*CAD*+1*CA">
+                      🇨🇦 Canada
+                    </option>
+                                        <option value="30*CVE*+238*CV">
+                      🇨🇻 Cape Verde
+                    </option>
+                                        <option value="14*CDF*+243*CD">
+                      🇨🇩 Democratic Republic of the Congo
+                    </option>
+                                        <option value="3*XOF*+225*CI">
+                      🇨🇮 Cote D&#039;Ivoire (Ivory Coast)
+                    </option>
+                                        <option value="22*XAF*+241*GA">
+                      🇬🇦 Gabon
+                    </option>
+                                        <option value="4*GMD*+220*GM">
+                      🇬🇲 Gambia The
+                    </option>
+                                        <option value="25*EUR*+49*DE">
+                      🇩🇪 Germany
+                    </option>
+                                        <option value="5*GHS*+233*GH">
+                      🇬🇭 Ghana
+                    </option>
+                                        <option value="10*GNF*+224*GN">
+                      🇬🇳 Guinea
+                    </option>
+                                        <option value="11*XOF*+245*GW">
+                      🇬🇼 Guinea-Bissau
+                    </option>
+                                        <option value="6*KES*+254*KE">
+                      🇰🇪 Kenya
+                    </option>
+                                        <option value="16*LRD*+231*LR">
+                      🇱🇷 Liberia
+                    </option>
+                                        <option value="8*XOF*+223*ML">
+                      🇲🇱 Mali
+                    </option>
+                                        <option value="23*MUR*+230*MU">
+                      🇲🇺 Mauritius
+                    </option>
+                                        <option value="32*MAD*+212*MA">
+                      🇲🇦 Morocco
+                    </option>
+                                        <option value="12*XOF*+227*NE">
+                      🇳🇪 Niger
+                    </option>
+                                        <option value="29*NGN*+234*NG">
+                      🇳🇬 Nigeria
+                    </option>
+                                        <option value="28*QAR*+974*QA">
+                      🇶🇦 Qatar
+                    </option>
+                                        <option value="9*XOF*+221*SN">
+                      🇸🇳 Senegal
+                    </option>
+                                        <option value="26*SLL*+232*SL">
+                      🇸🇱 Sierra Leone
+                    </option>
+                                        <option value="31*ZAR*+27*ZA">
+                      🇿🇦 South Africa
+                    </option>
+                                        <option value="7*XOF*+228*TG">
+                      🇹🇬 Togo
+                    </option>
+                                        <option value="15*GBP*+44*GB">
+                      🇬🇧 United Kingdom
+                    </option>
+                                        <option value="24*USD*+1*US">
+                      🇺🇸 United States
+                    </option>
+                                                          </select>
+                                  </div>
+              </div>
+              <div class="form-group">
+                <input class="form-control" value="" placeholder="Legal full name" type="text" name="name" required="">
+                              </div>
+              <div class="form-group mb-3">
+                <input class="form-control" id="email" value="" type="text" name="email" placeholder="Email" required="">
+                              </div>
+              <div class="form-group">
+                <div class="input-group">
+                  <input class="form-control" autocomplete="off" placeholder="Password" value="" id="password" data-toggle="password" type="password" autocomplete="off" name="password" required="">
+                  <div class="input-group-append">
+                    <span class="input-group-text"><i class="fal fa-eye"></i></span>
+                  </div>
+                </div>
+                              </div>
+              <div class="row mt-3 mb-3">
+                <div class="col-8">
+                  <div class="custom-control custom-control-alternative custom-checkbox">
+                    <input class="custom-control-input" id=" customCheckLogin" type="checkbox" name="terms" required="">
+                    <label class="custom-control-label" for=" customCheckLogin">
+                      <span class="text-dark">I agree to our <a href="terms.html" class="text-info">terms & conditions</a></span>
+                    </label>
+                  </div>
+                </div>
+                <div class="col-4 text-right">
+                  <a href="login.html" class="text-info">Got an account?</a>
+                </div>
+              </div>
+                                          <div class="text-center">
+                <button type="submit" id="ggglogin" class="btn btn-dark btn-block my-4 register_button" id="update_password">Submit form</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/62d13180b0d10b6f3e7c760c/1g80iiodu';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+  
+  <script src="public/asset/dashboard/vendor/jquery/dist/jquery.min.js"></script>
+  <script src="public/asset/dashboard/vendor/js-cookie/js.cookie.js"></script>
+  <script src="public/asset/dashboard/vendor/jquery.scrollbar/jquery.scrollbar.min.js"></script>
+  <script src="public/asset/dashboard/vendor/chart.js/dist/Chart.min.js"></script>
+  <script src="public/asset/dashboard/vendor/chart.js/dist/Chart.extension.js"></script>
+  <script src="public/asset/dashboard/vendor/jvectormap-next/jquery-jvectormap.min.js"></script>
+  <script src="public/asset/dashboard/js/vendor/jvectormap/jquery-jvectormap-world-mill.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net/js/jquery.dataTables.min.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net-bs4/js/dataTables.bootstrap4.min.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net-buttons/js/dataTables.buttons.min.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net-buttons-bs4/js/buttons.bootstrap4.min.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net-buttons/js/buttons.html5.min.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net-buttons/js/buttons.flash.min.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net-buttons/js/buttons.print.min.js"></script>
+  <script src="public/asset/dashboard/vendor/datatables.net-select/js/dataTables.select.min.js"></script>
+  <script src="public/asset/dashboard/vendor/clipboard/dist/clipboard.min.js"></script>
+  <script src="public/asset/dashboard/vendor/select2/dist/js/select2.min.js"></script>
+  <script src="public/asset/dashboard/vendor/bootstrap-datepicker/dist/js/bootstrap-datepicker.min.js"></script>
+  <script src="public/asset/dashboard/vendor/nouislider/distribute/nouislider.min.js"></script>
+  <script src="public/asset/dashboard/vendor/dropzone/dist/min/dropzone.min.js"></script>
+  <script src="public/asset/dashboard/js/argon.js?v=1.1.0"></script>
+  <script src="public/asset/js/toast.js"></script>
+  <script src="public/asset/dashboard/js/pincode.js"></script>
+<script defer="" src="beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"63ede4a97bf0482794659e55d3dfbf88","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</div></body>
+
+</html>
+  <script>
+    function accountType() {
+      var account_type = $("#account_type").find(":selected").val();
+      if (account_type == "business") {
+        $("#displayBusiness").show();
+        $("#business_name").attr('required', '');
+        $("#mcc").attr('required', '');
+        $('.register_button').prop('disabled', true);
+      } else if (account_type == "individual") {
+        $("#displayBusiness").hide();
+        $("#business_name").attr('required', false);
+        $("#mcc").attr('required', false);
+        $('.register_button').prop('disabled', false);
+      }
+    }
+    $("#account_type").change(accountType);
+    accountType();
+    (function($) {
+      $(document).on('keyup', ".slug_input", function() {
+        $('.loader').show();
+        var valName = $(this).val();
+        var url = "http://getredpay.com/check-business";
+        $.post(url, {
+          business_name: valName,
+          "_token": "tkqGPivUn3jOc2vvvemWeIGJS6tfWcsZQMiYEwcI"
+        }, function(json) {
+          if (json.st == 1) {
+            $('.register_button').prop('disabled', false);
+            $('.loader').hide();
+            $("#name_exist").slideUp();
+            $("#name_available").show();
+          } else {
+            $('.register_button').prop('disabled', true);
+            $('.loader').hide();
+            $("#name_available").slideUp();
+            $("#name_exist").show();
+          }
+        }, 'json');
+        return false;
+      });
+    })(jQuery);
+  </script>
+  <script>
+    ! function($) {
+      'use strict';
+      $(function() {
+        $('[data-toggle="password"]').each(function() {
+          var input = $(this);
+          var eye_btn = $(this).parent().find('.input-group-text');
+          eye_btn.css('cursor', 'pointer').addClass('input-password-hide');
+          eye_btn.on('click', function() {
+            if (eye_btn.hasClass('input-password-hide')) {
+              eye_btn.removeClass('input-password-hide').addClass('input-password-show');
+              eye_btn.find('.fa').removeClass('fa-eye').addClass('fa-eye-slash')
+              input.attr('type', 'text');
+            } else {
+              eye_btn.removeClass('input-password-show').addClass('input-password-hide');
+              eye_btn.find('.fa').removeClass('fa-eye-slash').addClass('fa-eye')
+              input.attr('type', 'password');
+            }
+          });
+        });
+      });
+    }(window.jQuery);
+  </script>
+  

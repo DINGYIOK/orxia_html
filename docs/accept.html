@@ -1,0 +1,386 @@
+﻿<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Accept Payment</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="'Developer documentation'">
+    <link rel="shortcut icon" href="../public/asset/images/favicon.png">
+    <link rel="stylesheet" href="../public/asset/dashboard/vendor/%40fortawesome/fontawesome-free/css/all.min.css" type="text/css">
+    <link rel="stylesheet" href="../public/asset/dashboard/vendor/datatables.net-bs4/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="../public/asset/dashboard/vendor/datatables.net-buttons-bs4/css/buttons.bootstrap4.min.css">
+    <link rel="stylesheet" href="../public/asset/dashboard/vendor/datatables.net-select-bs4/css/select.bootstrap4.min.css">
+    <link rel="stylesheet" href="../public/asset/dashboard/vendor/quill/dist/quill.core.css">
+    <link rel="stylesheet" href="../public/asset/dashboard/css/argon.css?v=1.1.0" type="text/css">
+    <link rel="stylesheet" href="https://getredpay.com/public/asset/dashboard/css/datepicker.css" type="text/css">
+    <link rel="stylesheet" href="../public/asset/dashboard/css/pincode.css?v=1.1.0" type="text/css">
+    <link rel="stylesheet" href="https://getredpay.com/public/asset/static/style/toast.css" type="text/css">
+    <link rel="stylesheet" href="../public/asset/dashboard/vendor/prism/prism.css">
+    <link rel="stylesheet" href="../public/asset/dashboard/css/docs.css" type="text/css">
+    <link href="../public/asset/fonts/fontawesome/styles.min.css" rel="stylesheet" type="text/css">
+    <link href="../public/asset/fonts/fontawesome/css/all.css" rel="stylesheet" type="text/css">
+    <style>[wire\:loading], [wire\:loading\.delay], [wire\:loading\.inline-block], [wire\:loading\.inline], [wire\:loading\.block], [wire\:loading\.flex], [wire\:loading\.table], [wire\:loading\.grid], [wire\:loading\.inline-flex] {display: none;}[wire\:loading\.delay\.shortest], [wire\:loading\.delay\.shorter], [wire\:loading\.delay\.short], [wire\:loading\.delay\.long], [wire\:loading\.delay\.longer], [wire\:loading\.delay\.longest] {display:none;}[wire\:offline] {display: none;}[wire\:dirty]:not(textarea):not(input):not(select) {display: none;}input:-webkit-autofill, select:-webkit-autofill, textarea:-webkit-autofill {animation-duration: 50000s;animation-name: livewireautofill;}@keyframes livewireautofill { from {} }</style>
+        <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cern:wght@300;400;500;700&display=swap');
+</style>
+<style>
+
+
+
+.iti {
+    position: relative;
+    display: block;
+}
+
+@font-face{
+    font-family:'HKGroteskPro';
+    font-weight:400;
+    src:url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-Regular.woff2) format("woff2"),
+    url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-Regular.woff) format("woff")
+  }
+  @font-face{
+    font-family:'HKGroteskPro';
+    font-weight:500;
+    src:url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-Medium.woff2) format("woff2"),
+    url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-Medium.woff) format("woff")
+  }
+  @font-face{
+    font-family:'HKGroteskPro';
+    font-weight:700;
+    src:url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-Bold.woff2) format("woff2"),
+    url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-Bold.woff) format("woff")
+  }  
+  @font-face{
+    font-family:'HKGroteskPro';
+    font-weight:600;
+    src:url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-SemiBold.woff2) format("woff2"),
+    url(../public/asset/fonts/HKGroteskPro/HKGroteskPro-SemiBold.woff) format("woff")
+  }
+
+body
+{
+    font-family: "Cern", sans-serif;
+}
+pre,code,kbd,samp
+{
+    font-family: "Cern", Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+.tooltip
+{
+    font-family: "Cern", sans-serif;
+}
+.popover
+{
+    font-family: "Cern", sans-serif;
+}
+.text-monospace
+{
+    font-family: "Cern", Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace !important;
+}
+.btn-group-colors > .btn:before
+{
+    font-family: "Cern", sans-serif;
+}
+.has-danger:after
+{
+    font-family: 'Cern';
+}
+.fc-icon
+{
+    font-family: "Cern", sans-serif;
+}
+.ql-container
+{
+    font-family: "Cern", sans-serif;
+}
+</style></head>
+<!-- header begin-->
+
+<body class="">
+    <!-- Sidenav -->
+    <nav class="sidenav navbar navbar-vertical fixed-left navbar-expand-xs navbar-light dd-bg" id="sidenav-main">
+        <div class="scrollbar-inner">
+            <!-- Brand -->
+            <div class="sidenav-header d-flex align-items-center">
+                <a class="navbar-brand" href="../index.htm">
+                    <img src="../public/asset/images/logo.png" class="navbar-brand-img" alt="...">
+                </a>
+                <div class="ml-auto">
+                    <!-- Sidenav toggler -->
+                    <div class="sidenav-toggler d-none d-xl-block" data-action="sidenav-unpin" data-target="#sidenav-main">
+                        <div class="sidenav-toggler-inner">
+                            <i class="sidenav-toggler-line"></i>
+                            <i class="sidenav-toggler-line"></i>
+                            <i class="sidenav-toggler-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar-inner mb-5">
+                <!-- Collapse -->
+                <div class="collapse navbar-collapse" id="sidenav-collapse-main">
+                    <!-- Nav items -->
+                    <h6 class="navbar-heading p-0 text-muted">Home</h6>
+                    <ul class="navbar-nav mb-4">
+                        <li class="nav-item">
+                            <a class="nav-link " href="introduction.html">
+                                <span class="nav-link-text">Introduction</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="environments.html">
+                                <span class="nav-link-text">Environments</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="authentication.html">
+                                <span class="nav-link-text">Authentication</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="errors.html">
+                                <span class="nav-link-text">Errors</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="webhook.html">
+                                <span class="nav-link-text">Webhooks</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="currency.html">
+                                <span class="nav-link-text">Currency</span>
+                            </a>
+                        </li>                        
+                        <li class="nav-item">
+                            <a class="nav-link  active " href="accept.html">
+                                <span class="nav-link-text">Accept Payment</span>
+                            </a>
+                        </li>                        
+                        <li class="nav-item">
+                            <a class="nav-link " href="library.html">
+                                <span class="nav-link-text">Libraries &amp; Plugins</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <h6 class="navbar-heading p-0 text-muted">API Reference</h6>
+                    <ul class="navbar-nav mb-4">
+                        <li class="nav-item">
+                            <a class="nav-link " href="#payment" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="navbar-examples">
+                                <span class="nav-link-text">Payment</span>
+                            </a>
+                            <div class="collapse " id="payment">
+                                <ul class="nav nav-sm flex-column">
+                                    <li class="nav-item "><a href="payment/initiate.html" class="nav-link">Initiate Payment</a></li>
+                                    <li class="nav-item "><a href="payment/verify.html" class="nav-link">Verify a Payment</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                    <h6 class="navbar-heading p-0 text-muted">Support</h6>
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" target="_blank" href="../faq.html">
+                                <span class="nav-link-text">Help Center</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../login.html">
+                                <span class="nav-link-text">Get API Keys</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="main-content" id="panel">
+        <!-- Topnav -->
+        <nav class="navbar navbar-top navbar-expand navbar-dark">
+            <div class="container-fluid">
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <h6 class="h1 font-weight-bolder text-dark d-none d-sm-block">Accept Payment</h6>
+                    <ul class="navbar-nav align-items-center ml-md-auto">
+                        <li class="nav-item d-xl-none">
+                            <!-- Sidenav toggler -->
+                            <div class="pr-3 sidenav-toggler sidenav-toggler-light" data-action="sidenav-pin" data-target="#sidenav-main">
+                                <div class="sidenav-toggler-inner">
+                                    <i class="sidenav-toggler-line"></i>
+                                    <i class="sidenav-toggler-line"></i>
+                                    <i class="sidenav-toggler-line"></i>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                    <h6 class="h1 font-weight-bolder text-dark d-block d-sm-none">Accept Payment</h6>
+                    <ul class="navbar-nav align-items-center ml-auto ml-md-0">
+                        <li class="nav-item">
+                            <a class="nav-link pr-0 cursor-pointer text-dark" href="../login.html" target="_blank">Sign In</a>
+                        </li>
+                        <li class="nav-item ml-3">
+                            <a class="nav-link btn btn-primary" href="../register.html" target="_blank">Create account</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container-fluid">
+    <div class="content-wrapper">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="card-body text-left bg-light rounded mb-3 dd-bg">
+                            <h4 class="font-weight-bold"><i class="fal fa-acorn"></i> In a nutshell</h4>
+                            <p class="mb-0 text-dark">To accept a payment, create a transaction using our API, our client Javascript library, Popup JS, Payment JS, or HTML Checkout. Every transaction includes a link that can be used to complete payment.</p>
+                        </div>
+                                            </div>
+                    <div class="card-body">
+                        <h2 class="font-weight-bold">Collect customer information</h2>
+                        <p class="mb-3 text-dark">To initialize the transaction, you'll need to pass information such as email, first name, last name amount, transaction reference, etc. Email and amount are required. You can also pass any other additional information in the metadata object field. Here is the full list of parameters you can pass:</p>
+                        <div class="table-responsive">
+                            <table class="table table-flush">
+                                <thead>
+                                    <tr>
+                                        <th class="text-left">Parameter</th>
+                                        <th class="text-left">Type</th>
+                                        <th class="text-left">Required</th>
+                                        <th class="text-left">Description</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="text-left">public_key</td>
+                                        <td class="text-left">String</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">This is required for authentication</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">return_url</td>
+                                        <td class="text-left">Url</td>
+                                        <td class="text-left">No</td>
+                                        <td class="text-left">URL to redirect when a transaction is completed. <br>Successful transactions redirects to this url after payment. <br>{tx_ref} is returned, so you don't need to pass it with your url</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">tx_ref</td>
+                                        <td class="text-left">String</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">Your transaction reference. This MUST be unique for every transaction.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">first_name</td>
+                                        <td class="text-left">String</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">This is the first_name of your customer.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">last_name</td>
+                                        <td class="text-left">String</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">This is the last_name of your customer.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">email</td>
+                                        <td class="text-left">String</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">This is the email address of your customer. <br>Transaction notification will be sent to this email address.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">currency</td>
+                                        <td class="text-left">String</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">Currency to charge in. [ 'XOF',  'XAF',  'CAD',  'CVE',  'CDF',  'GMD',  'EUR',  'GHS',  'GNF',  'KES',  'LRD',  'MWK',  'MUR',  'MAD',  'NGN',  'QAR',  'RWF',  'SLL',  'ZAR',  'TZS',  'UGX',  'GBP',  'USD',  'ZMW' ]</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">amount</td>
+                                        <td class="text-left">Integer</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">Amount to charge the customer.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">customization</td>
+                                        <td class="text-left">Array</td>
+                                        <td class="text-left">Yes</td>
+                                        <td class="text-left">Contains title, description and logo of merchant<br>
+                                            {<br>
+                                            "title":"Title of payment",<br>
+                                            "description":"Description of payment",<br>
+                                            "logo":"https://assets.piedpiper.com/logo.png"<br>
+                                            }</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-left">meta</td>
+                                        <td class="text-left">Array</td>
+                                        <td class="text-left">No</td>
+                                        <td class="text-left">You can pass extra information here.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h2 class="anchor fw-bolder">HTML</h2>
+                        <pre class="rounded mb-3">
+<code class="language-html" data-lang="html">
+&lt;form method="POST" action="http://getredpay.com/ext_transfer" &gt;
+    &lt;input type="hidden" name="public_key" value="{public_key}" /&gt;
+    &lt;input type="hidden" name="return_url" value="https://example.com/returnurl" /&gt;
+    &lt;input type="hidden" name="tx_ref" value="SDBM3ZntiU" /&gt;
+    &lt;input type="hidden" name="amount" value="100" /&gt;
+    &lt;input type="hidden" name="currency" value="USD" /&gt;
+    &lt;input type="hidden" name="email" value="<a href="../cdn-cgi/l/email-protection.html" class="__cf_email__" data-cfemail="e79e8892958a868e8ba7829f868a978b82c984888a">[email&#160;protected]</a>" /&gt;
+    &lt;input type="hidden" name="first_name" value="John" /&gt;
+    &lt;input type="hidden" name="last_name" value="Doe" /&gt;
+    &lt;input type="hidden" name="title" value="Test Payment" /&gt;
+    &lt;input type="hidden" name="description" value="Payment Description" /&gt;
+    &lt;input type="hidden" name="logo" value="https://example.com/logo.png" /&gt;
+    &lt;input type="hidden" name="meta" value="" /&gt;
+    &lt;input type="submit" value="submit" /&gt;
+&lt;/form&gt;
+</code>
+                        </pre>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+        
+
+        <!-- footer begin -->
+    </div>
+    </div>
+
+    <script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js.html"></script><script src="../public/asset/dashboard/vendor/jquery/dist/jquery.min.js"></script>
+    <script src="../public/asset/dashboard/vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../public/asset/dashboard/vendor/js-cookie/js.cookie.js"></script>
+    <script src="../public/asset/dashboard/vendor/jquery.scrollbar/jquery.scrollbar.min.js"></script>
+    <script src="../public/asset/dashboard/vendor/jquery-scroll-lock/dist/jquery-scrollLock.min.js"></script>
+    <script src="../public/asset/dashboard/vendor/jvectormap-next/jquery-jvectormap.min.js"></script>
+    <script src="../public/asset/dashboard/js/vendor/jvectormap/jquery-jvectormap-world-mill.js"></script>
+    <script src="../public/asset/dashboard/vendor/clipboard/dist/clipboard.min.js"></script>
+    <script src="../public/asset/dashboard/vendor/select2/dist/js/select2.min.js"></script>
+    <script src="../public/asset/dashboard/js/argon.js?v=1.1.0"></script>
+    <script src="https://getredpay.com/public/asset/dashboard/js/datepicker.js"></script>
+    <script src="../public/asset/dashboard/js/pincode.js"></script>
+    <script src="https://getredpay.com/public/asset/static/js/toast.js"></script>
+    <script src="../public/js/imask.js"></script>
+    <script src="../public/asset/dashboard/vendor/prism/prism.js"></script>
+
+<script defer="" src="../beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"63ede4a97bf0482794659e55d3dfbf88","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</div></body>
+
+</html>
+<script src="../public/vendor/livewire/livewire.js?id=de3fca26689cb5a39af4" data-turbo-eval="false" data-turbolinks-eval="false"></script><script data-turbo-eval="false" data-turbolinks-eval="false">window.livewire = new Livewire();window.Livewire = window.livewire;window.livewire_app_url = 'https://getredpay.com';window.livewire_token = 'tkqGPivUn3jOc2vvvemWeIGJS6tfWcsZQMiYEwcI';window.deferLoadingAlpine = function (callback) {window.addEventListener('livewire:load', function () {callback();});};let started = false;window.addEventListener('alpine:initializing', function () {if (! started) {window.livewire.start();started = true;}});document.addEventListener("DOMContentLoaded", function () {if (! started) {window.livewire.start();started = true;}});</script>
+
+
+<script>
+    $(document).ready(function() {
+        $("code[class^='language-']").each(function() {
+            $(this).html($(this).html().trim());
+        });
+
+        Prism.highlightAll();
+    });
+</script>
